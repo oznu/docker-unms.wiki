@@ -59,6 +59,8 @@ Click the `Apply` button then finish creating the container.
 
 In your browser go to `https://<hostname or ip of dsm>:<public https port>`, for example, `https://dsm.local:8443`:
 
+> Don't use a `.local` domain for the hostname like is shown in the screenshot. It's unlikely your Ubiquiti devices will be able to resolve these types of domains. Use the IP address of your NAS instead.
+
 ![UNMS Setup](https://github.com/oznu/docker-unms/wiki/images/80-unms-synology-setup.png)
 
 Uncheck the box to use Let's Encrypt, this won't work unless you're port forwarding 80/443 from the internet to your NAS.
