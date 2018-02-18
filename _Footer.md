@@ -1,0 +1,1 @@
+[oznu/unms](https://hub.docker.com/r/oznu/unms/) is a 3rd party image and not affiliated with Ubiquiti Networks. You should no expect support from Ubiquiti when using this image.
