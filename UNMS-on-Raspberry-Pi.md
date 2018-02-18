@@ -191,7 +191,7 @@ To reset all UNMS settings:
 
 ```
 docker-compose down
-rm -rf /home/pi/unms/config
+sudo rm -rf /home/pi/unms/config
 docker-compose up -d
 ```
 
