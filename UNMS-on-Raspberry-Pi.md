@@ -127,8 +127,6 @@ services:
     volumes:
       - ./config:/config
     environment:
-      - PGID=1000
-      - PUID=1000
       - TZ=Europe/London
       - PUBLIC_HTTPS_PORT=443
       - PUBLIC_WS_PORT=443
@@ -137,7 +135,7 @@ services:
 * The `restart: always` line instructs docker to setup the container so that it that will automatically start again if the Raspberry Pi is rebooted, or if the container unexpectedly quits or crashes.
 * The `./config:/config` instructs docker to share the local folder `config` with the container. This will allow you to recreate or update the docker container without losing any settings or config.
 * The `TZ=Europe/London` line sets the timezone for the container. Pick your [closest timezone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones) and use that instead.
-* For an explanation of the `PGID` and `PUID` environment variables please see [User & Group Identifiers](https://github.com/oznu/docker-unms#user--group-identifiers).
+
 Save and close the file by pressing ```CTRL+X```.
 
 ## 4. Start UNMS
