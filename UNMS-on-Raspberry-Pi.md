@@ -151,6 +151,7 @@ docker-compose up -d
 * Docker will now download the latest [oznu/unms](https://hub.docker.com/r/oznu/unms/) docker image.
 * It might take some time to download the initial image which is about 250 MB compressed. 
 * The ```-d``` flag tells ```docker-compose``` to run the container as a background process.
+* UNMS can take several minutes to start the first time you run the container. Please be patient.
 
 You'll probably want to view the UNMS logs to check everything is working:
 
