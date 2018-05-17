@@ -79,5 +79,6 @@ To update to the latest version of UNMS and the oznu/unms container:
 4. Remove all port mappings
 5. Select `unms-old` then click `Settings` then `Duplicate settings`
 6. Name the container `unms`
-7. Start the `unms` container
-8. Delete the `unms-old` container
+7. Re-apply all port mappings
+8. Start the `unms` container
+9. Delete the `unms-old` container
